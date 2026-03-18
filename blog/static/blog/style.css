@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7fa;
+}
+.hero{
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg , #6c63ff, #5a54e6);
+    color: white;
+}
+.hero .btn{
+    display: inline-block;
+    margin-top: 20px;
+    padding :10px 20px;
+    background:white;
+    color: #333;
+    border-radius: 5px;
+    text-decoration: none;
+}
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    background: #111;
+    color: white;
+    padding: 20px 40px;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+}
+.features{
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+}
+.feature-card{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 25%;
+    text-align: center;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.2);
+}
+.post{
+    padding: 40px;
+}
+/* Container */
+.container {
+    padding: 30px;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+}
+
+.cta{
+    text-align: center;
+padding: 60px;
+background :#111;
+color: white;
+}
+.cta .btn{
+    background: white;
+    color: black;
+    padding: 10px 20px;
+}
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+    margin-top: 30px;
+}

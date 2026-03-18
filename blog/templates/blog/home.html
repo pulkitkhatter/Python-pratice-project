@@ -1,0 +1,17 @@
+{% extends 'blog/base.html' %}
+
+{% block content %}
+{%include 'blog/components/hero.html'%}
+{%include 'blog/components/features.html'%}
+<section class="posts">
+<h2>📌 Latest Posts</h2>
+
+{% for post in posts %}
+    <div class="card">
+        <h3>{{ post.title }}</h3>
+        <p>{{ post.content }}</p>
+    </div>
+{% endfor %}
+</section>
+{%include 'blog/components/cta.html'%}
+{% endblock %}
